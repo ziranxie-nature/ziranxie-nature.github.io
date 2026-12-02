@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" role="img" aria-label="Trainer Photo Placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#fef2f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="230" fill="url(#bg)"/>
+  <circle cx="160" cy="82" r="36" fill="#cbd5e1"/>
+  <path d="M98 195c0-34 27-60 62-60s62 26 62 60" fill="#cbd5e1"/>
+  <!-- Small Pokeball emblem -->
+  <g transform="translate(260, 14) scale(0.72)">
+    <circle cx="32" cy="32" r="28" fill="#ffffff" stroke="#1e293b" stroke-width="4"/>
+    <path d="M4 32a28 28 0 0 1 56 0z" fill="#dc2626" stroke="#1e293b" stroke-width="4"/>
+    <line x1="4" y1="32" x2="60" y2="32" stroke="#1e293b" stroke-width="4"/>
+    <circle cx="32" cy="32" r="9" fill="#ffffff" stroke="#1e293b" stroke-width="4"/>
+  </g>
+  <text x="160" y="216" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#64748b">
+    Replace with assets/photo.jpg
+  </text>
+</svg>

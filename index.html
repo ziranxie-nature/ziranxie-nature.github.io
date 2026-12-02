@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ziran Xie's Homepage</title>
+  <meta name="description" content="Academic homepage of Ziran Xie (谢自然) — Ph.D. Student at Macau University of Science and Technology. Research on Hyperspectral Image Reconstruction, Computer Vision, and Smart Agriculture." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <a class="brand-pokeball" href="#about" aria-label="Home">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+            <path d="M2 12a10 10 0 0 1 20 0z" fill="#dc2626" stroke="#1e293b" stroke-width="2"/>
+            <line x1="2" y1="12" x2="22" y2="12" stroke="#1e293b" stroke-width="2"/>
+            <circle cx="12" cy="12" r="3.2" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+          </svg>
+          <span>Ziran Xie</span>
+        </a>
+        <a class="lang-switch" href="zh/index.html" title="切换到中文版">中文</a>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#service">Service</a>
+        <a href="#honors">Honors</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- About / Trainer Card -->
+    <section id="about" class="trainer-card">
+      <div class="trainer-card-bar">
+        <span class="trainer-id-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" fill="#fff" stroke="#dc2626" stroke-width="2.2"/>
+            <path d="M2 12h20" stroke="#dc2626" stroke-width="2.2"/>
+            <circle cx="12" cy="12" r="3" fill="#dc2626"/>
+          </svg>
+          RESEARCH TRAINER CARD
+        </span>
+        <span>ORCID: 0009-0000-2099-4995</span>
+      </div>
+
+      <h1 class="hero-name">Ziran Xie (谢自然)</h1>
+
+      <div class="trainer-grid">
+        <div class="trainer-info-col">
+          <p class="hero-subtitle">Ph.D. Student · Faculty of Innovation Engineering, Macau University of Science and Technology</p>
+
+          <div class="type-badges">
+            <span class="type-pill type-optics"><img class="poke-type-icon" src="assets/types/electric.svg" alt="Electric" /> Hyperspectral &amp; Optics</span>
+            <span class="type-pill type-vision"><img class="poke-type-icon" src="assets/types/psychic.svg" alt="Psychic" /> Computer Vision</span>
+            <span class="type-pill type-agri"><img class="poke-type-icon" src="assets/types/grass.svg" alt="Grass" /> Smart Agriculture</span>
+          </div>
+
+          <p class="bio-text">
+            I am a Ph.D. student in the Faculty of Innovation Engineering at
+            <a href="https://www.must.edu.mo/" target="_blank" rel="noopener">Macau University of Science and Technology (MUST)</a>
+            (since Sep. 2026). Previously, I received my M.Eng. in Optical Engineering from
+            <a href="https://www.scau.edu.cn/" target="_blank" rel="noopener">South China Agricultural University (SCAU)</a>
+            in 2025, and my B.Eng. in Computer Science and Technology from
+            <a href="https://www.ustb.edu.cn/" target="_blank" rel="noopener">University of Science and Technology Beijing (USTB)</a>
+            in 2022.
+          </p>
+
+          <p class="bio-text">
+            My research focuses on <strong>hyperspectral image reconstruction</strong>,
+            <strong>object detection &amp; segmentation</strong>, and <strong>intelligent agricultural &amp; forestry sensing</strong>
+            (e.g., UAV-based remote sensing and fruit quality inspection).
+          </p>
+
+          <div class="hero-links">
+            <a href="mailto:ziranxie2000@gmail.com">Email</a>
+            <span>·</span>
+            <a href="https://orcid.org/0009-0000-2099-4995" target="_blank" rel="noopener">ORCID</a>
+            <span>·</span>
+            <a href="https://www.scopus.com/authid/detail.uri?authorId=58316303400" target="_blank" rel="noopener">Scopus</a>
+            <span>·</span>
+            <a href="https://github.com/" target="_blank" rel="noopener" title="Replace with your GitHub profile URL">GitHub</a>
+            <!-- Optional: uncomment and add your Google Scholar URL -->
+            <!-- <span>·</span> <a href="YOUR_GOOGLE_SCHOLAR_URL" target="_blank" rel="noopener">Google Scholar</a> -->
+          </div>
+
+          <div class="trainer-stats" aria-label="Scopus Research Metrics">
+            <div class="stat-box">
+              <span class="stat-value">5</span>
+              <span class="stat-label">Documents (Scopus)</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">52</span>
+              <span class="stat-label">Citations</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">4</span>
+              <span class="stat-label">h-index</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portrait-col">
+          <div class="card-deck-wrapper">
+            <button type="button" class="deck-arrow" id="card-prev" aria-label="Previous card face" title="Previous card">‹</button>
+
+            <div class="holo-card-scene" id="holo-scene">
+              <div class="holo-card" id="holo-card" data-rarity="rainbow" title="Click card to switch holo effect">
+                <div class="holo-card-face">
+                  <!-- Full card PNG exported from pokecardmaker.net (auto-shown if present) -->
+                  <img class="full-card-png" id="full-card-png" src="assets/cards/08-14-ziran-xie.png" alt="Ziran Xie Custom Pokémon Card" />
+
+                  <!-- Built-in fallback HTML card face -->
+                  <div class="holo-card-inner" id="fallback-card-inner">
+                    <div>
+                      <div class="tcard-header">
+                        <span class="tcard-stage" id="tcard-stage">Ph.D.</span>
+                        <span class="tcard-name">Ziran Xie</span>
+                        <span class="tcard-hp" id="tcard-hp">
+                          HP 260
+                          <img id="tcard-type-icon" src="assets/types/electric.svg" alt="Electric" />
+                        </span>
+                      </div>
+
+                      <div class="tcard-art">
+                        <img
+                          id="tcard-art-img"
+                          src="assets/photo.jpg"
+                          alt="Ziran Xie"
+                          onerror="this.onerror=null; this.src='assets/avatar-placeholder.svg';"
+                        />
+                      </div>
+                      <div class="tcard-caption-bar" id="tcard-caption">NO. 58316303400 · Optical &amp; CV Researcher</div>
+                    </div>
+
+                    <div class="tcard-moves">
+                      <div class="tcard-move">
+                        <div class="tcard-move-head">
+                          <span class="tcard-move-title">
+                            <img src="assets/types/electric.svg" alt="Electric" />
+                            Spectral Recon
+                          </span>
+                          <span>80+</span>
+                        </div>
+                        <div class="tcard-move-desc">Reconstructs VIS-NIR hyperspectral cubes.</div>
+                      </div>
+                      <div class="tcard-move">
+                        <div class="tcard-move-head">
+                          <span class="tcard-move-title">
+                            <img src="assets/types/grass.svg" alt="Grass" />
+                            YOLOv8 Vision
+                          </span>
+                          <span>120</span>
+                        </div>
+                        <div class="tcard-move-desc">Detects &amp; segments targets in agri-forestry.</div>
+                      </div>
+                    </div>
+
+                    <div class="tcard-footer">
+                      <span>MUST · SCAU · USTB</span>
+                      <span id="tcard-rarity-mark">★ SSR</span>
+                    </div>
+                  </div>
+                  <div class="holo-shine"></div>
+                  <div class="holo-glare"></div>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" class="deck-arrow" id="card-next" aria-label="Next card face" title="Next card">›</button>
+          </div>
+
+          <div class="card-bottom-controls">
+            <div class="card-meta-bar">
+              <span class="card-meta-pill" id="card-stage-label">Card 1 / 3</span>
+              <span class="card-meta-pill" id="holo-effect-label">✨ Rainbow</span>
+            </div>
+            <div class="card-hint">Click card: switch holo · ‹ ›: switch photo/card</div>
+
+            <button type="button" class="companion-widget" id="companion-btn" title="Click to switch partner Pokémon!">
+              <img id="companion-icon" class="poke-type-icon" src="assets/types/electric.svg" alt="Electric" />
+              <span id="companion-text">Partner: Pikachu · Lv. 26</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <h2 class="section-title">
+        <!-- Great Ball SVG -->
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+          <path d="M2 12a10 10 0 0 1 20 0z" fill="#2563eb" stroke="#1e293b" stroke-width="2"/>
+          <path d="M5 6.5l3 3M19 6.5l-3 3" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/>
+          <line x1="2" y1="12" x2="22" y2="12" stroke="#1e293b" stroke-width="2"/>
+          <circle cx="12" cy="12" r="3" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+        </svg>
+        Education
+      </h2>
+
+      <div class="section-card">
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <div class="timeline-date">Sep. 2026 – Present</div>
+            <div class="timeline-body">
+              <strong>Macau University of Science and Technology (MUST)</strong>, Macau, China
+              <div class="timeline-sub">Ph.D. Student, Faculty of Innovation Engineering (Expected Jun. 2029)</div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">Sep. 2022 – Jun. 2025</div>
+            <div class="timeline-body">
+              <strong>South China Agricultural University (SCAU)</strong>, Guangzhou, China
+              <div class="timeline-sub">M.Eng. in Optical Engineering, School of Electronic Engineering (School of Artificial Intelligence)</div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">Sep. 2018 – Jun. 2022</div>
+            <div class="timeline-body">
+              <strong>University of Science and Technology Beijing (USTB)</strong>, Beijing, China
+              <div class="timeline-sub">B.Eng. in Computer Science and Technology, School of Computer and Communication Engineering</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section id="news" class="section">
+      <h2 class="section-title">
+        <!-- Ultra Ball SVG -->
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+          <path d="M2 12a10 10 0 0 1 20 0z" fill="#1e293b" stroke="#1e293b" stroke-width="2"/>
+          <path d="M7.5 3.5v4.5a4.5 4.5 0 0 0 9 0V3.5" fill="none" stroke="#f59e0b" stroke-width="2"/>
+          <line x1="2" y1="12" x2="22" y2="12" stroke="#1e293b" stroke-width="2"/>
+          <circle cx="12" cy="12" r="3" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+        </svg>
+        News
+      </h2>
+
+      <div class="section-card">
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <div class="timeline-date">Sep. 2026</div>
+            <div class="timeline-body">Started my Ph.D. journey at <strong>Macau University of Science and Technology (MUST)</strong>!</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">May 2026</div>
+            <div class="timeline-body">Our paper on <em>VIS-NIR transmittance hyperspectral image reconstruction for litchi fruits</em> was published in <strong>Computers and Electronics in Agriculture</strong>.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">Oct. 2025</div>
+            <div class="timeline-body">First-author paper integrating hyperspectral reconstruction and YOLOv8 for litchi detection &amp; segmentation appeared in <strong>Computers and Electronics in Agriculture</strong>.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">Nov. 2024</div>
+            <div class="timeline-body">Co-authored paper on UAV-reconstructed hyperspectral early detection of pine wilt disease published in <strong>Frontiers in Plant Science</strong>.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Dex (Publications) -->
+    <section id="publications" class="section">
+      <div class="section-header-row">
+        <h2 class="section-title">
+          <!-- Master Ball SVG -->
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+            <path d="M2 12a10 10 0 0 1 20 0z" fill="#7c3aed" stroke="#1e293b" stroke-width="2"/>
+            <circle cx="7" cy="7" r="2" fill="#f472b6"/>
+            <circle cx="17" cy="7" r="2" fill="#f472b6"/>
+            <line x1="2" y1="12" x2="22" y2="12" stroke="#1e293b" stroke-width="2"/>
+            <circle cx="12" cy="12" r="3" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+          </svg>
+          Research Dex (Publications)
+        </h2>
+
+        <div class="dex-frame-switcher" role="group" aria-label="Dex frame style">
+          <button type="button" class="dex-mode-btn active" data-dex-mode="pokedex">📟 Classic Pokédex</button>
+          <button type="button" class="dex-mode-btn" data-dex-mode="rotom">📱 Rotom Phone</button>
+        </div>
+      </div>
+
+      <div class="pokedex-shell" id="dex-shell" data-frame="pokedex">
+        <!-- Rotom Phone Lightning Horn & Pointed Tail (official silhouette) -->
+        <svg class="rotom-horn-svg" viewBox="0 0 120 64" aria-hidden="true">
+          <path d="M48 64 L54 34 L34 32 L78 4 L68 30 L88 32 L74 64 Z" fill="#e85a3f" stroke="#8c2d1b" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M55 58 L60 36 L45 34 L73 14 L66 31 L79 33 L70 58 Z" fill="#f27a63" opacity="0.55"/>
+        </svg>
+        <svg class="rotom-tail-svg" viewBox="0 0 60 52" aria-hidden="true">
+          <path d="M16 2 L44 2 L30 48 Z" fill="#e85a3f" stroke="#8c2d1b" stroke-width="3.5" stroke-linejoin="round"/>
+          <line x1="19" y1="9" x2="41" y2="9" stroke="#8c2d1b" stroke-width="3"/>
+        </svg>
+
+        <!-- Classic Pokédex Top Bar -->
+        <div class="pokedex-topbar">
+          <div class="pokedex-leds">
+            <span class="pokedex-lens"></span>
+            <span class="pokedex-dot red"></span>
+            <span class="pokedex-dot yellow"></span>
+            <span class="pokedex-dot green"></span>
+          </div>
+          <span class="pokedex-bar-title">POKÉDEX OS · 4 ENTRIES</span>
+        </div>
+
+        <!-- Rotom Phone Forehead (Camera Notch + Rotom Face) -->
+        <div class="rotom-forehead">
+          <div class="rotom-notch-camera" title="Rotom Phone Camera">
+            <span class="rotom-camera-lens"></span>
+          </div>
+          <div class="rotom-face-emblem" aria-hidden="true">
+            <svg width="46" height="26" viewBox="0 0 46 26">
+              <ellipse cx="13" cy="11" rx="6" ry="8.5" transform="rotate(-10 13 11)" fill="#38bdf8" stroke="#ffffff" stroke-width="2"/>
+              <ellipse cx="33" cy="11" rx="6" ry="8.5" transform="rotate(10 33 11)" fill="#38bdf8" stroke="#ffffff" stroke-width="2"/>
+              <path d="M18 20 L21 17 L23 20 L25 17 L28 20" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span class="rotom-bolt-badge">⚡ ROTOM PHONE · 4 ENTRIES</span>
+        </div>
+
+        <div class="pokedex-screen">
+          <p class="pub-note">
+            <strong>Bold</strong> indicates Ziran Xie. Indexed from ORCID; see
+            <a href="https://www.scopus.com/authid/detail.uri?authorId=58316303400" target="_blank" rel="noopener">Scopus</a>
+            for citation metrics and preprints.
+          </p>
+
+          <div class="pub-list">
+        <article class="pub-card" data-slot="electric">
+          <div class="pub-dex">
+            <span class="pub-dex-type">SPECTRAL</span>
+            <span class="pub-dex-num">#001</span>
+          </div>
+          <div>
+            <div class="pub-meta">
+              <span class="venue-badge">Computers and Electronics in Agriculture · May 2026</span>
+              <span class="dex-lv-badge" title="JCR Q1 · Impact Factor 10.3">
+                <span class="dex-lv-rank">★ JCR Q1</span>
+                <span class="dex-lv-val">Lv.10.3 <span class="dex-lv-if">(IF)</span></span>
+              </span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://doi.org/10.1016/j.compag.2026.111541" target="_blank" rel="noopener">
+                VIS-NIR transmittance hyperspectral image reconstruction for litchi fruits
+              </a>
+            </h3>
+            <p class="pub-authors">
+              Teng Long, <strong>Ziran Xie</strong>, Yibin Luo, Min He, Dandan Liu, Xunjing Chen, Manyi Guan, Jing Zhao, Yubin Lan, Yongbing Long
+            </p>
+            <div class="pub-links">
+              <a href="https://doi.org/10.1016/j.compag.2026.111541" target="_blank" rel="noopener">DOI ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-card" data-slot="grass">
+          <div class="pub-dex">
+            <span class="pub-dex-type">VISION</span>
+            <span class="pub-dex-num">#002</span>
+          </div>
+          <div>
+            <div class="pub-meta">
+              <span class="venue-badge">Computers and Electronics in Agriculture · Oct. 2025</span>
+              <span class="dex-lv-badge" title="JCR Q1 · Impact Factor 10.3">
+                <span class="dex-lv-rank">★ JCR Q1</span>
+                <span class="dex-lv-val">Lv.10.3 <span class="dex-lv-if">(IF)</span></span>
+              </span>
+              <span class="role-badge">First Author</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://doi.org/10.1016/j.compag.2025.110659" target="_blank" rel="noopener">
+                Enhanced litchi fruit detection and segmentation method integrating hyperspectral reconstruction and YOLOv8
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong>Ziran Xie</strong>, Wentao Liu, Yuanhang Li, Jun Du, Teng Long, Haitao Xu, Yongbing Long, Jing Zhao
+            </p>
+            <div class="pub-links">
+              <a href="https://doi.org/10.1016/j.compag.2025.110659" target="_blank" rel="noopener">DOI ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-card" data-slot="psychic">
+          <div class="pub-dex">
+            <span class="pub-dex-type">UAV</span>
+            <span class="pub-dex-num">#003</span>
+          </div>
+          <div>
+            <div class="pub-meta">
+              <span class="venue-badge">Frontiers in Plant Science · Nov. 2024</span>
+              <span class="dex-lv-badge" title="JCR Q1 · Impact Factor 5.9">
+                <span class="dex-lv-rank">★ JCR Q1</span>
+                <span class="dex-lv-val">Lv.5.9 <span class="dex-lv-if">(IF)</span></span>
+              </span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://doi.org/10.3389/fpls.2024.1453761" target="_blank" rel="noopener">
+                Early detection of pine wilt disease based on UAV reconstructed hyperspectral image
+              </a>
+            </h3>
+            <p class="pub-authors">
+              Wentao Liu, <strong>Ziran Xie</strong>, Jun Du, Yuanhang Li, Yongbing Long, Yubin Lan, Tianyi Liu, Si Sun, Jing Zhao
+            </p>
+            <div class="pub-links">
+              <a href="https://doi.org/10.3389/fpls.2024.1453761" target="_blank" rel="noopener">DOI ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-card" data-slot="water">
+          <div class="pub-dex">
+            <span class="pub-dex-type">FOREST</span>
+            <span class="pub-dex-num">#004</span>
+          </div>
+          <div>
+            <div class="pub-meta">
+              <span class="venue-badge">Frontiers in Forests and Global Change · Jun. 2023</span>
+              <span class="dex-lv-badge" title="JCR Q1 · Impact Factor 4.3">
+                <span class="dex-lv-rank">★ JCR Q1</span>
+                <span class="dex-lv-val">Lv.4.3 <span class="dex-lv-if">(IF)</span></span>
+              </span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://doi.org/10.3389/ffgc.2023.1203626" target="_blank" rel="noopener">
+                Visible-near-infrared hyperspectral imaging combined with ensemble learning for the nutrient content of Pinus elliottii × P. caribaea canopy needles detection
+              </a>
+            </h3>
+            <p class="pub-authors">
+              Teng Long, XiaoLiang Che, Wenbin Guo, Yubin Lan, <strong>Ziran Xie</strong>, Wentao Liu, Jinsheng Lv, Yongbing Long, Tianyi Liu, Jing Zhao
+            </p>
+            <div class="pub-links">
+              <a href="https://doi.org/10.3389/ffgc.2023.1203626" target="_blank" rel="noopener">DOI ↗</a>
+            </div>
+          </div>
+        </article>
+          </div>
+        </div>
+
+        <!-- Classic Pokédex Bottom Controls -->
+        <div class="pokedex-controls" aria-hidden="true">
+          <div class="dex-dpad"></div>
+          <div class="dex-ab-btns">
+            <span class="dex-pill-btn blue"></span>
+            <span class="dex-pill-btn green"></span>
+          </div>
+          <div class="dex-speaker">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Service -->
+    <section id="service" class="section">
+      <h2 class="section-title">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <polygon points="12,2 15,9 22,9.5 16.5,14.2 18.2,21 12,17.3 5.8,21 7.5,14.2 2,9.5 9,9" fill="#f59e0b" stroke="#1e293b" stroke-width="1.6"/>
+        </svg>
+        Academic Service
+      </h2>
+      <div class="section-card">
+        <ul class="clean-list">
+          <li>This trainer is too lazy and left nothing here.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Honors & Awards -->
+    <section id="honors" class="section">
+      <h2 class="section-title">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="10" r="6" fill="#fde68a" stroke="#1e293b" stroke-width="1.8"/>
+          <path d="M9 15.5L7 22l5-2.5L17 22l-2-6.5" fill="#dc2626" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        Honors and Awards (Gym Badges)
+      </h2>
+      <div class="section-card">
+        <ul class="clean-list">
+          <li>This trainer is too lazy and left nothing here.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-pill">© 2026 Ziran Xie (谢自然) · Built with HTML/CSS &amp; GitHub Pages · Pokémon-inspired Academic Theme</span>
+  </footer>
+
+  <script src="js/pokemon.js"></script>
+</body>
+</html>
