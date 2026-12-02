@@ -1,35 +1,65 @@
-# Ziran Xie's Academic Homepage (Pokémon Theme)
+# Ziran Xie (谢自然) · Pokémon-Themed Academic Homepage
 
-这是一个参考 `yuhongwei22.github.io` 学术结构、并融入宝可梦（Pokédex / Trainer Card）风格的静态个人主页，纯 HTML/CSS/JS 实现，无需 Jekyll 编译即可直接在 **GitHub Pages** 上线。
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--2099--4995-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-2099-4995)
+[![Scopus](https://img.shields.io/badge/Scopus-58316303400-E9711C)](https://www.scopus.com/authid/detail.uri?authorId=58316303400)
 
-## 目录结构
+A bilingual (**English / 中文**) static academic personal homepage for **Ziran Xie (谢自然)**, featuring a Pokémon-inspired visual design—pure HTML/CSS/JS with zero build steps required for GitHub Pages.
+
+## Features
+
+- **Pokémon In-Game Menu Navigation**: Sticky header inspired by Pokémon Bag/Menu UI with a snappy sliding pill indicator and `▶` selection cursor.
+- **3D Holo Trainer Card & FGO-Style Card Switcher**:
+  - Pointer-tracked 3D perspective tilt and holographic foil engine (`assets/cards/08-14-ziran-xie.png`).
+  - Randomly loads one of 5 holo rarities (`Regular Holo`, `Cosmos Holo`, `Rainbow`, `Gold Secret`, `Radiant`) on startup; **left-click** the card to cycle holo effects with a burst animation, and use **`‹` / `›`** arrows to switch card faces.
+  - Interactive **Partner Pokémon** widget (`Pikachu`, `Bulbasaur`, `Mewtwo`, `Charmander`) and Gen 9 circular type badges.
+- **Hoenn Starter Research Metrics**: Scopus metrics (`Documents`, `Citations`, `h-index`) styled with cropped Hoenn starter backgrounds (`Treecko`, `Torchic`, `Mudkip`).
+- **Research Dex (Publications)**:
+  - Switchable between **Classic Pokédex** (retro handheld LCD scanlines & hardware controls) and **Rotom Phone** (official coral-red lightning horn, glowing blue eyes, pointed tail & Gen 9 OS cards).
+  - Each paper card displays its **JCR Quartile** and **Impact Factor** combined into a Pokémon **`Lv.` indicator** (`★ JCR Q1 | Lv.10.3 (IF)`).
+- **Custom Pokémon Section & Footer Artworks**: Distinct translucent Pokémon backdrops for each section and a seamless **Hoenn Ending** (`Latias`, `Latios`, `Brendan`, `May`) full-bleed footer.
+
+## Project Structure
 
 ```text
-github-homepage/
-├── index.html                   # 英文版主页（默认首页）
+├── index.html          # English homepage (default)
 ├── zh/
-│   └── index.html               # 中文版主页
+│   └── index.html      # Chinese homepage
 ├── css/
-│   └── style.css                # 宝可梦训练家卡片风格样式
+│   └── style.css       # Layout, Pokémon UI themes & 3D holo shaders
 ├── js/
-│   └── pokemon.js               # 搭档宝可梦切换小彩蛋
-└── assets/
-    ├── avatar-placeholder.svg   # 默认占位头像
-    └── photo.jpg                # 【请放入你的个人照片】
+│   └── pokemon.js      # 3D tilt, random holo, card deck, nav slider & Dex mode switcher
+├── assets/
+│   ├── bg/             # Main backdrop, section backgrounds & Hoenn footer banner
+│   ├── cards/          # Custom Pokémon card artwork (08-14-ziran-xie.png)
+│   └── types/          # Gen 9 circular type SVG icons
+└── README.md
 ```
 
-## 快速上线步骤（顺便解决 ICCV 照片直链）
+## Technical Implementation & Credits
 
-1. **放入你的个人照片**：把你的个人证件照/半身照命名为 `photo.jpg`，放到 `assets/` 目录下（即 `assets/photo.jpg`）。页面会自动加载它；如果暂未放入，会自动显示占位图。
-2. **创建 GitHub 仓库**：在 GitHub 新建一个公开仓库，命名为 `<你的GitHub用户名>.github.io`。
-3. **上传文件**：将 `github-homepage/` 里的所有文件和文件夹（`index.html`、`zh/`、`css/`、`js/`、`assets/`）上传到该仓库根目录。
-4. **开启 GitHub Pages**：进入仓库 `Settings -> Pages`，将 Branch 设为 `main` / `/ (root)` 并保存。
-5. **访问链接**：
-   - 你的个人主页：`https://<你的GitHub用户名>.github.io/`
-   - **ICCV 注册可直接填的照片直链**：`https://<你的GitHub用户名>.github.io/assets/photo.jpg`
+- **3D Holographic Card Engine**:
+  - Inspired by [`simeydotme/pokemon-cards-css`](https://github.com/simeydotme/pokemon-cards-css).
+  - **Pointer-Tracked 3D Physics**: Normalized cursor coordinates inside `#holo-card` dynamically update CSS custom properties (`--pointer-x`, `--pointer-y`, `--rotate-x`, `--rotate-y`, `--bg-x`, `--bg-y`), driving `perspective(750px)` 3D tilt (`rotateX` / `rotateY`) in `js/pokemon.js`.
+  - **Pure CSS Foil & Glare Shaders**: Multi-layered CSS gradients (`repeating-linear-gradient`, `radial-gradient`) composited with `mix-blend-mode: color-dodge` (`.holo-shine`) and `mix-blend-mode: overlay` (`.holo-glare`) simulate 5 distinct holo finishes (`Regular Holo`, `Cosmos Holo`, `Rainbow`, `Gold Secret`, `Radiant`) with zero external shader textures.
+- **Custom Card Artwork**:
+  - The custom Trainer card (`assets/cards/08-14-ziran-xie.png`, `1490×2080` standard TCG aspect ratio) was created with **[PokéCardMaker.net](https://pokecardmaker.net/)** and integrated directly beneath the interactive 3D holo layers.
+- **Pokémon Type Icons & UI Details**:
+  - Gen 9 circular type badges sourced from [`partywhale/pokemon-type-icons`](https://github.com/partywhale/pokemon-type-icons).
+  - Hardware-accelerated sliding navigation indicator (`translate3d` with programmatic `scrollend` lock), dual-mode `Research Dex` (`Classic Pokédex` vs. `Rotom Phone` via `data-frame` CSS theming and inline SVG silhouettes), and `mask-image` alpha-blended Hoenn footer banner.
 
-## 建议手动补充的几处信息
+## Local Preview
 
-- **GitHub / Google Scholar 链接**：在 `index.html` 和 `zh/index.html` 的个人链接区替换你的 GitHub 主页地址（也可取消注释加上 Google Scholar）。
-- **荣誉奖项 & 学术服务**：由于 ORCID 未填写这两栏，目前页面中留好了对应板块，你可以直接按格式补充奖学金、获奖或审稿经历。
-- **Scopus 第 5 篇文献**：Scopus Preview 显示你有 5 篇文献（总引用 52，h-index 4），而 ORCID 公开列表有 4 篇。如有第 5 篇（或预印本），可在 `Publications` 区域按 `#005` 卡片格式补上。
+Run any static HTTP server from the root directory:
+
+```bash
+python -m http.server 8765
+```
+
+Then open `http://localhost:8765/` (or `http://localhost:8765/zh/index.html`).
+
+## Deploy to GitHub Pages
+
+1. Create a public repository named `<your-username>.github.io`.
+2. Push or upload all files in this directory to the repository root (`main` branch).
+3. Go to **Settings → Pages → Source**, select **Deploy from a branch** (`main` / `/ (root)`), and save.
+4. *(Optional)* Update the `GitHub` profile link in `index.html` and `zh/index.html` with your GitHub username.
