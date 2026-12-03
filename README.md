@@ -47,6 +47,10 @@ A bilingual (**English / 中文**) static academic personal homepage for **Ziran
   - Gen 9 circular type badges sourced from [`partywhale/pokemon-type-icons`](https://github.com/partywhale/pokemon-type-icons).
   - Hardware-accelerated sliding navigation indicator (`translate3d` with programmatic `scrollend` lock), dual-mode `Research Dex` (`Classic Pokédex` vs. `Rotom Phone` via `data-frame` CSS theming and inline SVG silhouettes), and `mask-image` alpha-blended Hoenn footer banner.
 
+## Disclaimer
+
+This is a **non-commercial personal academic homepage**. Pokémon and all related characters, names, card templates, and artworks belong to Nintendo / Creatures Inc. / GAME FREAK inc. and their respective original artists.
+
 ## Local Preview
 
 Run any static HTTP server from the root directory:
