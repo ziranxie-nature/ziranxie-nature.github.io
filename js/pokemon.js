@@ -142,7 +142,7 @@
   const cardDeck = isZh
     ? [
         {
-          fullCardPng: rootPrefix + "assets/cards/08-14-ziran-xie.png",
+          fullCardPng: rootPrefix + "assets/cards/08-14-ziran-xie.jpg",
           photo: rootPrefix + "assets/photo.jpg",
           stage: "博士",
           hp: "HP 260",
@@ -151,7 +151,7 @@
           rarityMark: "★ SSR"
         },
         {
-          fullCardPng: rootPrefix + "assets/cards/08-14-ziran-xie.png",
+          fullCardPng: rootPrefix + "assets/cards/08-14-ziran-xie.jpg",
           photo: rootPrefix + "assets/photo2.jpg",
           stage: "硕士",
           hp: "HP 220",
@@ -160,7 +160,7 @@
           rarityMark: "★ SR"
         },
         {
-          fullCardPng: rootPrefix + "assets/cards/08-14-ziran-xie.png",
+          fullCardPng: rootPrefix + "assets/cards/08-14-ziran-xie.jpg",
           photo: rootPrefix + "assets/photo3.jpg",
           stage: "学士",
           hp: "HP 180",
@@ -171,7 +171,7 @@
       ]
     : [
         {
-          fullCardPng: rootPrefix + "assets/cards/08-14-ziran-xie.png",
+          fullCardPng: rootPrefix + "assets/cards/08-14-ziran-xie.jpg",
           photo: rootPrefix + "assets/photo.jpg",
           stage: "Ph.D.",
           hp: "HP 260",
@@ -180,7 +180,7 @@
           rarityMark: "★ SSR"
         },
         {
-          fullCardPng: rootPrefix + "assets/cards/08-14-ziran-xie.png",
+          fullCardPng: rootPrefix + "assets/cards/08-14-ziran-xie.jpg",
           photo: rootPrefix + "assets/photo2.jpg",
           stage: "M.Eng.",
           hp: "HP 220",
@@ -189,7 +189,7 @@
           rarityMark: "★ SR"
         },
         {
-          fullCardPng: rootPrefix + "assets/cards/08-14-ziran-xie.png",
+          fullCardPng: rootPrefix + "assets/cards/08-14-ziran-xie.jpg",
           photo: rootPrefix + "assets/photo3.jpg",
           stage: "B.Eng.",
           hp: "HP 180",
@@ -241,15 +241,15 @@
       tArt.src = item.photo;
     }
 
-    // Check if full-card PNG from pokecardmaker.net exists; if yes, show it!
+    // Check if full-card image exists; if yes, show it and keep fallback hidden!
     if (fullCardImg && fallbackInner) {
       fullCardImg.onload = () => {
         fullCardImg.hidden = false;
-        fallbackInner.style.visibility = "hidden";
+        fallbackInner.hidden = true;
       };
       fullCardImg.onerror = () => {
         fullCardImg.hidden = true;
-        fallbackInner.style.visibility = "visible";
+        fallbackInner.hidden = false;
       };
       fullCardImg.src = item.fullCardPng;
     }
@@ -291,6 +291,12 @@
       slider.style.width = `${linkEl.offsetWidth}px`;
       slider.style.height = `${linkEl.offsetHeight}px`;
       slider.style.transform = `translate3d(${linkEl.offsetLeft}px, ${linkEl.offsetTop}px, 0)`;
+
+      // On mobile horizontal swipe tray, auto-center the active tab
+      if (window.innerWidth <= 768) {
+        const targetScroll = linkEl.offsetLeft - (navContainer.clientWidth - linkEl.offsetWidth) / 2;
+        navContainer.scrollTo({ left: Math.max(0, targetScroll), behavior: "smooth" });
+      }
     };
 
     let activeId = "about";

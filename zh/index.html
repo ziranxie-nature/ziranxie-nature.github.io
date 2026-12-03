@@ -105,11 +105,11 @@
             <div class="holo-card-scene" id="holo-scene">
               <div class="holo-card" id="holo-card" data-rarity="rainbow" title="左击卡面切换闪卡特效">
                 <div class="holo-card-face">
-                  <!-- 若放入 pokecardmaker.net 导出的整卡 PNG，会自动覆盖显示并继承 3D 闪卡特效 -->
-                  <img class="full-card-png" id="full-card-png" src="../assets/cards/08-14-ziran-xie.png" alt="谢自然自定义宝可梦卡牌" />
+                  <!-- 放入 pokecardmaker.net 导出的整卡图，直接继承 3D 闪卡特效 -->
+                  <img class="full-card-png" id="full-card-png" src="../assets/cards/08-14-ziran-xie.jpg" alt="谢自然自定义宝可梦卡牌" fetchpriority="high" />
 
-                  <!-- 内置默认卡面 -->
-                  <div class="holo-card-inner" id="fallback-card-inner">
+                  <!-- 内置默认卡面（仅在自定义卡图加载失败时显示） -->
+                  <div class="holo-card-inner" id="fallback-card-inner" hidden>
                     <div>
                       <div class="tcard-header">
                         <span class="tcard-stage" id="tcard-stage">博士</span>
@@ -173,7 +173,10 @@
               <span class="card-meta-pill" id="card-stage-label">卡面 1 / 3</span>
               <span class="card-meta-pill" id="holo-effect-label">✨ 彩虹闪</span>
             </div>
-            <div class="card-hint">左击卡面切换闪卡特效 · ‹ › 切换不同卡面</div>
+            <div class="card-hint">
+              左击卡面切换闪卡特效 · ‹ › 切换不同卡面<br />
+              闪卡特效：<a href="https://github.com/simeydotme/pokemon-cards-css" target="_blank" rel="noopener">pokemon-cards-css</a> · 卡面制作：<a href="https://pokecardmaker.net/" target="_blank" rel="noopener">PokéCardMaker.net</a>
+            </div>
 
             <button type="button" class="companion-widget" id="companion-btn" title="点击切换你的搭档宝可梦！">
               <img id="companion-icon" class="poke-type-icon" src="../assets/types/electric.svg" alt="电属性" />

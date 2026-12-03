@@ -925,8 +925,19 @@ a:hover {
 .card-hint {
   margin-top: 0;
   font-size: 0.7rem;
+  line-height: 1.45;
   color: var(--text-muted);
   text-align: center;
+}
+
+.card-hint a {
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.card-hint a:hover {
+  color: var(--poke-blue);
 }
 
 .companion-widget {
@@ -1758,14 +1769,107 @@ a:hover {
   font-weight: 500;
 }
 
-/* ---------- Responsive ---------- */
-@media (max-width: 740px) {
+/* ---------- Responsive (Tablets / Unfolded Foldables & Mobile Android/iOS) ---------- */
+@media (max-width: 900px) {
+  .trainer-grid {
+    grid-template-columns: 1fr 292px;
+    gap: 1.25rem;
+  }
+
+  .holo-card-scene {
+    width: 220px;
+  }
+
+  .companion-widget {
+    width: 220px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .nav-inner {
+    padding: 0.55rem 0.9rem;
+    gap: 0.5rem;
+  }
+
+  /* Swipeable single-row menu tray (crisp edges, no fade) */
+  .nav-links {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .nav-links::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-links a {
+    font-size: 0.8rem;
+    padding: 0.24rem 0.55rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .container {
+    padding: 1.15rem 0.85rem 1.25rem;
+  }
+
+  .trainer-card {
+    padding: 1.15rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-name {
+    font-size: 1.48rem;
+  }
+
   .trainer-grid {
     grid-template-columns: 1fr;
+    gap: 1.35rem;
   }
 
   .portrait-col {
     order: -1;
+  }
+
+  .card-deck-wrapper {
+    width: 100%;
+    gap: 6px;
+  }
+
+  .holo-card-scene {
+    width: min(240px, calc(100vw - 118px));
+  }
+
+  .companion-widget {
+    width: min(240px, 100%);
+  }
+
+  .trainer-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.45rem;
+  }
+
+  .stat-box {
+    padding: 0.5rem 0.35rem;
+  }
+
+  .stat-value {
+    font-size: 1.05rem;
+  }
+
+  .stat-label {
+    font-size: 0.64rem;
+  }
+
+  .section-card {
+    padding: 1rem 1.05rem;
   }
 
   .timeline-item {
@@ -1773,15 +1877,46 @@ a:hover {
     gap: 0.15rem;
   }
 
-  .pub-card {
-    grid-template-columns: 1fr;
+  .pokedex-shell {
+    padding: 10px;
   }
 
-  .pub-dex {
+  .pokedex-screen {
+    padding: 0.85rem 0.75rem 0.95rem;
+  }
+
+  .rotom-bolt-badge {
+    display: none;
+  }
+
+  .pokedex-shell[data-frame="pokedex"] .pub-card,
+  .pokedex-shell[data-frame="rotom"] .pub-card {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+    padding: 0.85rem;
+  }
+
+  .pokedex-shell[data-frame="pokedex"] .pub-dex,
+  .pokedex-shell[data-frame="rotom"] .pub-dex {
     flex-direction: row;
-    gap: 0.5rem;
+    justify-content: space-between;
     min-height: auto;
-    justify-content: flex-start;
-    padding: 0.35rem 0.65rem;
+    padding: 0.42rem 0.75rem;
+  }
+
+  .pokedex-shell[data-frame="rotom"] .pub-dex::after {
+    width: 48px;
+    margin-top: 0;
+  }
+
+  .site-footer {
+    min-height: 220px;
+    height: 48vw;
+    padding: 2rem 0.85rem 0.85rem;
+  }
+
+  .footer-pill {
+    font-size: 0.74rem;
+    padding: 0.35rem 0.85rem;
   }
 }

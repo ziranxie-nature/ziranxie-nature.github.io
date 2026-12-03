@@ -115,11 +115,11 @@
             <div class="holo-card-scene" id="holo-scene">
               <div class="holo-card" id="holo-card" data-rarity="rainbow" title="Click card to switch holo effect">
                 <div class="holo-card-face">
-                  <!-- Full card PNG exported from pokecardmaker.net (auto-shown if present) -->
-                  <img class="full-card-png" id="full-card-png" src="assets/cards/08-14-ziran-xie.png" alt="Ziran Xie Custom Pokémon Card" />
+                  <!-- Full card image exported from pokecardmaker.net -->
+                  <img class="full-card-png" id="full-card-png" src="assets/cards/08-14-ziran-xie.jpg" alt="Ziran Xie Custom Pokémon Card" fetchpriority="high" />
 
-                  <!-- Built-in fallback HTML card face -->
-                  <div class="holo-card-inner" id="fallback-card-inner">
+                  <!-- Built-in fallback HTML card face (hidden unless custom image fails) -->
+                  <div class="holo-card-inner" id="fallback-card-inner" hidden>
                     <div>
                       <div class="tcard-header">
                         <span class="tcard-stage" id="tcard-stage">Ph.D.</span>
@@ -183,7 +183,10 @@
               <span class="card-meta-pill" id="card-stage-label">Card 1 / 3</span>
               <span class="card-meta-pill" id="holo-effect-label">✨ Rainbow</span>
             </div>
-            <div class="card-hint">Click card: switch holo · ‹ ›: switch photo/card</div>
+            <div class="card-hint">
+              Click card: switch holo · ‹ ›: switch card<br />
+              Holo CSS: <a href="https://github.com/simeydotme/pokemon-cards-css" target="_blank" rel="noopener">pokemon-cards-css</a> · Card: <a href="https://pokecardmaker.net/" target="_blank" rel="noopener">PokéCardMaker.net</a>
+            </div>
 
             <button type="button" class="companion-widget" id="companion-btn" title="Click to switch partner Pokémon!">
               <img id="companion-icon" class="poke-type-icon" src="assets/types/electric.svg" alt="Electric" />
